@@ -65,6 +65,6 @@ In CSS:
 -Added and logo
 -Moved images to under text
 
-### Update 6
+### Update 7
 -Added flag image
 -Reformatted images
