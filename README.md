@@ -29,7 +29,6 @@ https://weinricks-portfolio.netlify.app/
     - Lighthouse Metrics
 
 ## What I Learned
-How to:
     - Create a website using HTML
     - Update a CONTENT.md file
     - Add image folders
