@@ -7,12 +7,13 @@ I troubleshoot and repair network complications all across the MSU East Lansing 
 My previous occupations included Michigan State Police Trooper, Military Police platoon sergeant in the United States Army, firearms instructor trainer, weapons armorer, and armed security officer.
 
 ## Projects
+### MSU Breslin Center
+### MSU Power Outage
 ### MiPistol
 Firearm registration website for State of Michigan
-### MSP Rifle Training Program
-Patrol rifle training for all of the MSP
-### Michigan Forfeited Weapons
-Turn-in and destruction process for all firearms and other weapons seized by Michigan law enforcement agencies 
+### MSP Trooper
+### Michigan State Polie
+### Military Service
 
 ## Contact
 Platt Weinrick

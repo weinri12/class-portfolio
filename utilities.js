@@ -1,8 +1,9 @@
+// Add event listener for scroll reveal (AI)
 window.onload = function() {
-    ScrollReveal().reveal('.content', { delay: 500 });
+    ScrollReveal().reveal('.content', { delay: 100 });
 
 }
-// Add event listener for theme toggle
+// Add event listener for theme toggle (AI assist with modification)
 document.addEventListener("DOMContentLoaded", function() {
     const themeToggle = document.getElementById("theme-toggle");
     const isDarkMode = localStorage.getItem("theme") === "dark";

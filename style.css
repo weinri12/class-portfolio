@@ -171,7 +171,7 @@ main {
     transition: transform 0.3s ease;
 }
 
-/* rotate the brand image slightly when hovering over it and increase the size slightly */
+/* rotate the brand image slightly when hovering over it and increase the size slightly (AI assisted */
 .brand img:hover {
     transform: rotate(15deg) scale(1.08);
 }
@@ -203,7 +203,7 @@ nav ul li {
     display: inline-block;
 }
 
-/* In CSS change the nav buttons background color when hovering over them */
+/* In CSS change the nav buttons background color when hovering over them (AI) */
 nav ul li a:hover {
     background: #404040;
     color: var(--secondary);
@@ -219,7 +219,7 @@ nav ul li a {
     padding: 1rem 2rem;
     display: inline-block;
 }
-/* In CSS change the nav buttons background color when hovering over them */
+/* In CSS change the nav buttons background color when hovering over them (AI) */
 body.dark-mode nav {
     background: #252c36;
     color: #f0f2f5;
@@ -230,7 +230,7 @@ body.dark-mode nav ul li a {
     color: #f0f2f5;
 }
 
-/* In CSS change the nav buttons background color when hovering over them */
+/* In CSS change the nav buttons background color when hovering over them (AI) */
 body.dark-mode nav ul li a:hover {
     background: #5a8de0;
     color: #ffffff;
